@@ -1,0 +1,2 @@
+snapshot_date,item_id,item_name,category,zone,unit,reorder_level,last_movement,storage_bin
+2026-11-24,ZZ-0003,"Тестовая позиция, нет столбца quantity",Уход,care,упак.,5,2026-11-20,C-99-03

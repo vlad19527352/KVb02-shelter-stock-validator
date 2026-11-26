@@ -1,0 +1,2 @@
+snapshot_date,item_id,item_name,category,zone,unit,quantity,reorder_level,last_movement,storage_bin
+2026-11-24,ZZ-0001,"Тестовая позиция, ноль",Уход,care,упак.,0,5,,C-99-01
